@@ -1,6 +1,6 @@
-# 청크 기반 파일 전송 시스템 · TCP 소켓과 멀티스레드
+# 청크 기반 파일 전송 시스템 (G1HW4)
 
-데이터통신 수업 팀 과제 · 3인 · 2024.11
+데이터통신 수업 팀 과제 · 3인 · 2024.11 · Python, TCP 소켓, 멀티스레드
 
 클라이언트 4개가 각자 가진 약 500MB 파일을 128KB 조각(청크)으로 나눠, 서버를 거쳐 서로 주고받는 프로그램입니다. 서버는 파일을 저장하지 않고 요청과 데이터를 전달만 합니다. 전송이 끝나면 모든 클라이언트가 파일 4개를 갖게 되고, MD5 해시로 원본과 같은지 확인합니다.
 
@@ -8,11 +8,11 @@
 
 ## 역할
 
-| 이름 | 담당 |
-| --- | --- |
-| 권수현 ([1eodran](https://github.com/1eodran)) | 알고리즘 설계 · 구현, 발표, README 작성 |
-| 남태인 ([skaxodls](https://github.com/skaxodls)) | 알고리즘 설계 · 구현, 디버깅 |
-| 안민호 ([mino0427](https://github.com/mino0427)) | 클라이언트 · 서버 연결, 로그 정의, README 작성 |
+| | 이름 | 담당 |
+| :---: | --- | --- |
+| <a href="https://github.com/1eodran"><img src="https://github.com/1eodran.png?size=120" width="60" alt="권수현"></a> | 권수현 ([1eodran](https://github.com/1eodran)) | 알고리즘 설계 · 구현, 발표, README 작성 |
+| <a href="https://github.com/skaxodls"><img src="https://github.com/skaxodls.png?size=120" width="60" alt="남태인"></a> | 남태인 ([skaxodls](https://github.com/skaxodls)) | 알고리즘 설계 · 구현, 디버깅 |
+| <a href="https://github.com/mino0427"><img src="https://github.com/mino0427.png?size=120" width="60" alt="안민호"></a> | 안민호 ([mino0427](https://github.com/mino0427)) | 클라이언트 · 서버 연결, 로그 정의, README 작성 |
 
 원본 저장소: [mino0427/G1HW4](https://github.com/mino0427/G1HW4)
 
