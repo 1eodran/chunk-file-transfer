@@ -193,7 +193,7 @@ def start_client(host="34.68.170.234", port=9999):
                     header_end_index = response.index(b"<EoH>")
                     header = response[:header_end_index].decode()
                     chunk_data = response[header_end_index + 5:]  # 헤더 다음의 이진 데이터 부분
-                    chunk_data = chunk_data.rstrip(b"<END>")  # 마지막의 <END>' 제거
+                    chunk_data = chunk_data[:-len(b"<END>")]  # 마지막의 <END> 5바이트만 제거
                     message_type, sender_client_id, chunk_index,clock,_ = header.split(":")#################데이터 받는 형식이상 ,_ 추가함
                     chunk_index = int(chunk_index)
 
