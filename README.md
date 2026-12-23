@@ -106,7 +106,6 @@ Python 3만 있으면 됩니다. 과제에서는 서버를 Google Cloud(Debian, 
 | `server.py`, `client.py` | 최종 코드 |
 | `최종/` | 과제 때 서버 주소로 실행한 `server.py` |
 | `G1HW4/`, `ksh/`, `mino/` | 개발 중 팀원별로 작업한 코드 |
-| `HW4description.pdf` | 과제 설명서 |
 
 ## 트러블슈팅
 
